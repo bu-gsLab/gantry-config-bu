@@ -1,0 +1,68 @@
+# Load this file with the line:
+#
+# LOADCONFIG "" Config\ETL\Inverted_Site_Config.txt
+#
+# This file has the site-specific configuration data for the scripts in
+# ETLModules/Inverted V5
+
+default.BASEPLATE.2.1.pos: {334.394,448.372,75.516}
+default.BASEPLATE.2.1.rot: {0.001,0.001,0.002,0.999}
+
+default.BASEPLATE.2.2.pos: {385.527007,448.873511,75.516}
+default.BASEPLATE.2.2.rot: {-0.000269,-0.000001,-0.000148,1.000000}
+
+default.BASEPLATE.2.3.pos: {437.859,450.096,74.456}
+default.BASEPLATE.2.3.rot: {0,0,0,1}
+
+default.BASEPLATE.2.4.pos: {484.181755,448.843714,75.516}
+default.BASEPLATE.2.4.rot: {0,0,0,1}
+
+# Hybrid Center Positions
+default.HYBRID.1.1.pos: {15.310533,282.963054,91.342327}
+default.HYBRID.1.2.pos: {46.471792,282.972550,91.385897}
+default.HYBRID.1.3.pos: {77.482837,283.064908,91.385905}
+default.HYBRID.1.4.pos: {108.397354,283.162182,91.375908}
+default.HYBRID.1.5.pos: {14.661964,339.758905,91.426053}
+default.HYBRID.1.6.pos: {45.675520,340.013304,91.401261}
+default.HYBRID.1.7.pos: {76.663092,340.341496,91.426201}
+default.HYBRID.1.8.pos: {107.614391,340.982527,91.962397}
+default.HYBRID.1.9.pos: {14.363657,396.191299,91.947402}
+default.HYBRID.1.10.pos: {45.286321,396.313106,91.947403}
+default.HYBRID.1.11.pos: {76.430122,396.416316,91.947401}
+default.HYBRID.1.12.pos: {107.340236,396.511576,91.947401}
+default.HYBRID.1.13.pos: {14.305160,453.191064,91.947404}
+default.HYBRID.1.14.pos: {45.210050,453.249235,91.947402}
+default.HYBRID.1.15.pos: {76.233118,453.325662,91.947403}
+default.HYBRID.1.16.pos: {107.178210,453.489979,91.947403}
+
+# Hybrid rotations
+default.HYBRID.1.1.rot: {0,0,0,1}
+default.HYBRID.1.2.rot: {0,0,0,1}
+default.HYBRID.1.3.rot: {0,0,1,0}
+default.HYBRID.1.4.rot: {0,0,1,0}
+default.HYBRID.1.5.rot: {0,0,0,1}
+default.HYBRID.1.6.rot: {0,0,0,1}
+default.HYBRID.1.7.rot: {0,0,1,0}
+default.HYBRID.1.8.rot: {0,0,1,0}
+default.HYBRID.1.9.rot: {0,0,0,1}
+default.HYBRID.1.10.rot: {0,0,0,1}
+default.HYBRID.1.11.rot: {0,0,1,0}
+default.HYBRID.1.12.rot: {0,0,1,0}
+default.HYBRID.1.13.rot: {0,0,0,1}
+default.HYBRID.1.14.rot: {0,0,0,1}
+default.HYBRID.1.15.rot: {0,0,1,0}
+default.HYBRID.1.16.rot: {0,0,1,0}
+
+# PCB positions, These are all with the inverted adapter on position 4
+# on chuck 2
+default.MODULE_PCB.1.1.pos: {488.621,450.707,70.974}
+default.MODULE_PCB.1.1.rot: {0,0,0,1}
+
+default.MODULE_PCB.1.2.pos: {488.621,450.707,70.974}
+default.MODULE_PCB.1.2.rot: {0,0,0,1}
+
+default.MODULE_PCB.1.3.pos: {488.621,450.707,70.974}
+default.MODULE_PCB.1.3.rot: {0,0,0,1}
+
+default.MODULE_PCB.1.4.pos: {488.621,450.707,70.974}
+default.MODULE_PCB.1.4.rot: {0,0,0,1}
