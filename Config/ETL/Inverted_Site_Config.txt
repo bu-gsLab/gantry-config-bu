@@ -53,7 +53,7 @@ default.HYBRID.1.14.rot: {0,0,0,1}
 default.HYBRID.1.15.rot: {0,0,1,0}
 default.HYBRID.1.16.rot: {0,0,1,0}
 
-# PCB positions, These are all with the inverted adapter on position 4
+# PCB positions for assembly, These are all with the inverted adapter on position 4
 # on chuck 2
 default.MODULE_PCB.1.1.pos: {488.621,450.707,70.974}
 default.MODULE_PCB.1.1.rot: {0,0,0,1}
@@ -66,3 +66,16 @@ default.MODULE_PCB.1.3.rot: {0,0,0,1}
 
 default.MODULE_PCB.1.4.pos: {488.621,450.707,70.974}
 default.MODULE_PCB.1.4.rot: {0,0,0,1}
+
+# PCB positions for Encapsulation, on chuck 2
+# default.MODULE_PCB.2.1.pos: {488.621,450.707,70.974}
+# default.MODULE_PCB.2.1.rot: {0,0,0,1}
+
+# default.MODULE_PCB.2.2.pos: {488.621,450.707,70.974}
+# default.MODULE_PCB.2.2.rot: {0,0,0,1}
+
+default.MODULE_PCB.2.3.pos: {436.879,449.202,73.454}
+default.MODULE_PCB.2.3.rot: {0,0,0,1}
+
+# default.MODULE_PCB.2.4.pos: {488.621,450.707,70.974}
+# default.MODULE_PCB.2.4.rot: {0,0,0,1}
